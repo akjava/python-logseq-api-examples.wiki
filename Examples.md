@@ -1,5 +1,4 @@
-## Examples
-### hello examples
+## hello examples
 example
 - logseq.App.getCurrentGraph
 - logseq.Editor.getAllPages
